@@ -1,0 +1,50 @@
+# Exported from:        http://Anas-MacBook-Pro-2.local:5516/
+# Release version:      24.1.0
+
+---
+apiVersion: xl-release/v1
+kind: Templates
+metadata:
+  path: /
+  home: test
+spec:
+- name: argo http
+  type: events.PostWebhookEndpoint
+  path: argo
+  authentication:
+    type: events.NoAuthentication
+- name: deploy post
+  type: events.PostWebhookEndpoint
+  path: deploy
+  authentication:
+    type: events.NoAuthentication
+- name: argo all
+  type: argocd.DeploymentConfig
+- name: deploy all
+  type: deploy.DeploymentConfig
+- name: argo
+  type: argocd.APIServer
+  url: https://host.k3d.internal:8080
+  username: admin
+  password: !value "argocd_APIServer_argo_password"
+  capabilities:
+  - remote
+- name: deploy
+  type: digitalai.DeployServer
+  url: http://host.docker.internal:4516
+  username: admin
+  password: !value "digitalai_DeployServer_deploy_password"
+  capabilities:
+  - remote
+- name: argo webhook
+  type: argo.StatusWebhookEventSource
+  eventSource: argo http
+  sourceServer: argo
+  liveDeploymentConfigs:
+  - argo all
+- name: deploy webhook
+  type: deploy.StatusWebhookEventSource
+  eventSource: deploy post
+  sourceServer: deploy
+  liveDeploymentConfigs:
+  - deploy all
