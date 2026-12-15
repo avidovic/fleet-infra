@@ -1,0 +1,12 @@
+# Exported from:        https://release-nightly.devops.dev.digitalai.cloud/
+# Release version:      27.1.0-beta.1215
+
+---
+apiVersion: xl-release/v1
+kind: Templates
+metadata:
+  path: /
+  home: oscar tests
+spec:
+- notifications: []
+  inheritFromParent: true
