@@ -10,6 +10,7 @@ metadata:
 spec:
 - template: Guided Tour for Release Managers
   scheduledStartDate: 2026-12-15T09:00:00Z
+  dueDate: 2026-12-15T10:00:00Z
   phases:
   - phase: Designing a release
     tasks:

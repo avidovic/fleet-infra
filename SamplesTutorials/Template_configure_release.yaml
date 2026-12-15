@@ -10,6 +10,7 @@ metadata:
 spec:
 - template: Configure Release
   scheduledStartDate: 2026-12-15T09:00:00Z
+  dueDate: 2026-12-15T10:00:00Z
   phases:
   - phase: Setup mail server
     tasks:

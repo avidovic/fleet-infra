@@ -16,6 +16,7 @@ spec:
 
     For more information, please read [Perform canary deployments](docs/27.1/how-to/perform-canary-deployments) on our documentation site.
   scheduledStartDate: 2018-01-23T08:00:00Z
+  dueDate: 2018-01-23T09:00:00Z
   phases:
   - phase: Canary phase
     tasks:

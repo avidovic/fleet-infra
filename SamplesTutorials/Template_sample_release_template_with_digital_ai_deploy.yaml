@@ -11,6 +11,7 @@ spec:
 - template: Sample Release Template with Digital.ai Deploy
   description: Major and minor release template.
   scheduledStartDate: 2026-12-15T09:00:00Z
+  dueDate: 2026-12-15T10:00:00Z
   phases:
   - phase: QA
     tasks:

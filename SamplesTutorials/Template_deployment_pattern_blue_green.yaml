@@ -17,6 +17,7 @@ spec:
 
     For more information, please read [Perform Blue/Green deployments](docs/27.1/how-to/perform-blue-green-deployments) on our documentation site.
   scheduledStartDate: 2018-01-23T08:00:00Z
+  dueDate: 2018-01-23T09:00:00Z
   phases:
   - phase: Select new environment
     tasks:
